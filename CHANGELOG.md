@@ -17,6 +17,21 @@ The contents of this Changelog are also included in the GitHub release.
 
 <!-- Notes for future releases go here. -->
 
+- **BREAKING CHANGE:** change the `peerDependencies` declaration to be compatible with all v3 versions of Prettier (`v3.x.x`)
+- change `devDependencies` so that the latest version of Prettier will be installed (note that the `package-lock.json` file was already unused in this project)
+- remove pinned versions of Prettier from `devDependencies`
+- update the GitHub workflow to run tests daily and on manual button press
+
+The most noise and largest maintenance burden of this project has come from my decision to limit compatibility to the latest MINOR version of Prettier rather than the more common MAJOR version. This was a defensive posture I took based on the fact that this plugin uses undocumented features of Prettier's plugin system that are in no way covered by their version compatibility considerations, as well as their general advice to pin exact versions of Prettier to avoid subtle formatting changes caused by different versions.
+
+The fact is, in the 3 years of this plugins existence, no releases of Prettier have actually broken anything. The HTML formatter is quite stable, and it seems unlikely that they would break an plugin like this. So, I am taking a new posture: support the latest v3 of Prettier, and run the tests daily to catch breaks.
+
+I hope this is a welcome change to users of the plugin!
+
+Given that this change relaxes a constraint that some users may be depending on, I am considering this a **breaking change** and bumping the MAJOR version of this package to reflect that.
+
+Thanks all for your understanding and support ❤️
+
 ## [v2.3.0](https://github.com/awmottaz/prettier-plugin-void-html/compare/v2.2.1...v2.3.0)
 
 ### Notable changes

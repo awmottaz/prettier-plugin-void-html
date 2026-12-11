@@ -1,10 +1,13 @@
-name: Node.js CI
+name: Test against latest Prettier
 
 on:
   push:
     branches: ["main"]
   pull_request:
     branches: ["main"]
+  schedule:
+    - cron: "15 9 * * *"
+  workflow_dispatch:
 
 jobs:
   lint:
