@@ -17,6 +17,8 @@ The contents of this Changelog are also included in the GitHub release.
 
 <!-- Notes for future releases go here. -->
 
+## [v3.0.0](https://github.com/awmottaz/prettier-plugin-void-html/compare/v2.3.0...v3.0.0)
+
 - **BREAKING CHANGE:** change the `peerDependencies` declaration to be compatible with all v3 versions of Prettier (`v3.x.x`)
 - change `devDependencies` so that the latest version of Prettier will be installed (note that the `package-lock.json` file was already unused in this project)
 - remove pinned versions of Prettier from `devDependencies`
